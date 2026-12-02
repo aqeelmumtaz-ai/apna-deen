@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apna Deen: Privacy Policy</title>
+<style>
+  body { font: 16px/1.65 -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; color: #1d2a22; }
+  h1 { color: #145329; margin-bottom: 4px; }
+  h2 { color: #145329; margin-top: 2em; font-size: 1.2em; }
+  .muted { color: #5b6b61; }
+  .ur { direction: rtl; text-align: right; font-family: "Noto Naskh Arabic", "Jameel Noori Nastaleeq", serif; font-size: 18px; line-height: 2; background: #f4f8f5; padding: 16px 20px; border-radius: 12px; }
+  li { margin: .3em 0; }
+</style>
+</head>
+<body>
+<h1>Apna Deen: Privacy Policy</h1>
+<p class="muted">App: Apna Deen (اپنا دین) · Package: pk.apnaislam.app · Effective: 17 November 2026 (revised the same day: halal checker barcode lookup, nearby mosques and halal food map, usage statistics; revised 23 November 2026: search words and Aqeel's questions are no longer sent, the language suggestion uses an encrypted request, My favourites added; revised 24 November 2026: a switch for the usage statistics, asked first in the EU, EEA, UK and Switzerland; sending an AI report; YouTube API Services; revised 30 November 2026: more OpenStreetMap search servers for the nearby map, and how long the places it finds are kept)</p>
+
+<p>Apna Deen is a Quran, hadith, prayer-times and duas app with an on-device Islamic AI assistant (Aqeel). It has no accounts and no ads. It sends usage statistics to Google Analytics for Firebase (which screens and features are used), so we can see what to improve. They are pseudonymous: tied to a random number for your installation, never to your name or an account. Nothing you type or say is sent: not your searches, not your questions to Aqeel or its answers, not your chat history or notes, not what you read, and not where you are (section 7). We do not run servers that receive data from the app, and we do not sell or share your personal information. This policy explains what stays on your phone and which online services the app contacts. The <a href="terms.html">Terms of Use</a> explain the rules for using the app.</p>
+
+<h2>1. Data that stays on your phone</h2>
+<ul>
+  <li><strong>Settings and progress.</strong> Reading positions, bookmarks, notes, tasbeeh counts, namaz tracker, khatam, Hajj/Umrah trackers, course progress, alarm choices and search history are stored only in the app's private storage.</li>
+  <li><strong>Aqeel (AI assistant).</strong> The AI model is downloaded once and runs on your phone. Aqeel's answers, your chat history, the name and language you ask Aqeel to remember, and any report you make are kept only on your phone, and nothing is sent to any AI service. <strong>Reports:</strong> when you mark an answer 👎, the app asks whether to send that report to us; only if you tap «Send», the question, Aqeel's answer and the reason you chose (e-mail addresses and long numbers masked, the question cut to 300 and the answer to 1,000 letters) are sent through Google Analytics for Firebase (section 7), so we can correct the mistake. Otherwise the report stays on your phone. Your questions are not sent either. The usage statistics in section 7 count only that a question was asked (typed or spoken), how it was answered (from the app's books, general knowledge, not found …) and any rating you give, never its words.</li>
+  <li><strong>Android backup.</strong> If you turned on Google backup, Android may include the app's settings in your own encrypted Google backup.</li>
+  <li><strong>Downloads folder.</strong> If you choose a downloads folder in the app's settings, copies of downloaded files (AI model, recitation audio, translations and search data) are kept in that folder on your phone, so they are not lost when the app is reinstalled or updated. Nothing in it is uploaded.</li>
+</ul>
+
+<h2>2. Location</h2>
+<p><strong>Language suggestion at first launch.</strong> When the app is opened for the first time, it asks BigDataCloud (api.bigdatacloud.net), over an encrypted connection, for the country and region of your internet connection, only to suggest a language. Like any website, the service sees your IP address; nothing else is sent. Without the internet, the language is suggested from your phone's own language and time-zone settings.</p>
+<p>If you allow it, the app reads your phone's location to calculate prayer times and the Qibla direction; that calculation happens on your phone. You can instead pick a city from the list and deny the permission. Three optional features send coordinates to a service, only to get an answer back:</p>
+<ul>
+  <li><strong>Place name:</strong> after your location is read, its coordinates are sent once to BigDataCloud (api.bigdatacloud.net) to get the name of your town and country.</li>
+  <li><strong>Weather:</strong> to show the current temperature on the prayer card, the coordinates of your prayer-times place, rounded to about 1 km, are sent to Open-Meteo (api.open-meteo.com) at most every 30 minutes.</li>
+  <li><strong>Nearby mosques and halal food:</strong> only when you open this map (it needs the internet), your phone's coordinates (or those of your prayer-times place, until your phone finds its location) are sent to the public OpenStreetMap search servers (overpass-api.de, maps.mail.ru, overpass.private.coffee, overpass.kumi.systems; the same request may go to more than one of them, so the fastest answer is used) to find mosques and halal-tagged places around you, and the map pictures for that area are loaded from tile.openstreetmap.org. The places found for the last eight areas you looked at are kept on your phone, shown again when you are within 1 km of one of them for up to 30 days, and looked up again when they are more than a day old.</li>
+</ul>
+<p>No name, account or device identifier is sent with these requests, and we never receive them.</p>
+
+<h2>3. Microphone (voice search and voice questions)</h2>
+<p>Optional, and used only while you hold the microphone button. Voice search uses your phone's own speech service (provided by Google or your phone maker under their privacy policy). A spoken question to Aqeel is saved briefly in the app's temporary storage so the on-device AI model can hear it, then deleted right away. The app never uploads or keeps recordings.</p>
+
+<h2>4. Camera (Qibla view, new moon, mosque timetable, halal check, barcode)</h2>
+<p>Optional, and used only when you open one of these features. The live camera view for the Qibla and the new moon is shown on your screen and never recorded. A photo you take or choose of a mosque timetable or a food label is read by your phone's own text recognition (on the phone, not online) to find prayer times or ingredients; the photo is never uploaded. A photo of a product's barcode is read on your phone too; only the barcode's digits are sent, as described below. New-moon sightings you log, and the jama'at times you confirm, are saved only on your phone.</p>
+
+<h2>5. Online content the app downloads</h2>
+<p>The Quran, hadith, duas, prayer times and alarms work offline. Optional features download content over encrypted (HTTPS) connections. These requests contain only what is needed to fetch the content; like any website, these services can see your device's IP address.</p>
+<ul>
+  <li>Quran translations, scripts and recitation: api.alquran.cloud, cdn.islamic.network, everyayah.com</li>
+  <li>Tafseer (22 books in 10 languages): cdn.jsdelivr.net, raw.githubusercontent.com, quranenc.com; audio tafseer: archive.org</li>
+  <li>AI model files for Aqeel: huggingface.co</li>
+  <li>Naats and Islamic videos: YouTube (embedded player and public video lists)</li>
+  <li><strong>My favourites</strong> (only if you add a channel, playlist or video, by pasting its link or sharing it to the app from YouTube or a browser): the app asks YouTube for that video's title or that channel's or playlist's public list of videos, and checks the channel's list again about once a day for new videos. Only the link or the channel's ID is sent. To find a channel from its @name and to read videos' lengths, the app uses <strong>YouTube API Services</strong>; YouTube's <a href="https://www.youtube.com/t/terms">Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> apply. The app does not use your Google or YouTube account. Your favourites are kept on your phone (and, if you chose a downloads folder, in that folder, so they survive a reinstall); they are never sent to us.</li>
+  <li>Moon-sighting announcements for the Hijri calendar: Google News search</li>
+  <li>Gold, silver and currency rates for the zakat calculator: gold.pk (in Pakistan), gold-api.com, open.er-api.com</li>
+  <li>Fatwa links (opened in your browser only when you tap them): banuri.edu.pk, fatwaqa.com, urdufatwa.com</li>
+  <li>Halal checker, product lookup (only when you scan or type a barcode, and only while online): the barcode is sent to Open Food Facts (world.openfoodfacts.org) to get the product's name and ingredients. Nothing else is sent; the last 200 products are kept on your phone.</li>
+  <li>Nearby mosques and halal food (only when you open the map): OpenStreetMap (overpass-api.de, maps.mail.ru, overpass.private.coffee, overpass.kumi.systems, tile.openstreetmap.org), as described in section 2.</li>
+</ul>
+<p>YouTube's, Google's and each website's own privacy policy applies to content you open from them.</p>
+
+<h2>6. Notifications, alarms and masjid mode</h2>
+<p>Azaan alarms and reminders are scheduled on your phone. Notification and alarm permissions are used only for the azaan and reminders. If you turn on masjid mode, the app asks for Do Not Disturb access on Android only to switch your ringer to silent or vibrate during the jama'at times you set, and back afterwards. None of this leaves your phone.</p>
+
+<h2>7. Usage statistics (Google Analytics for Firebase)</h2>
+<p><strong>Your choice.</strong> You can turn the usage statistics off and on at any time in Settings → About the app → «Usage statistics». In the EU, the EEA, the UK and Switzerland they are off until you say yes when the app asks you once; elsewhere they are on until you turn them off. When they are off, nothing is sent to Google Analytics (Firebase's automatic collection is switched off in the app until your choice is read).</p>
+<p>To learn which parts of the app are used and what to improve, the app uses Google Analytics for Firebase (Google LLC; <a href="https://policies.google.com/privacy">Google's privacy policy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>). It sends:</p>
+<ul>
+  <li><strong>Which screens are opened</strong>, by name only (for example "qibla", "reader_duas", "section_dhikr", "course_namaz", "hadith_reader_bukhari"), and a few feature events with plain labels: a halal check was made (from a photo, a barcode or typed text, and whether the product was found), the Qibla or moon camera view was opened, the moon view's mode.</li>
+  <li><strong>That a search was made</strong> in one of the app's search boxes (main search, masail, hadith chapters, settings), whether it was typed or spoken, how many results there were and which kind of result was opened. Never the words you searched for.</li>
+  <li><strong>That a question was asked to Aqeel</strong>, whether it was typed or spoken, how it was answered (from the app's books, general knowledge, not found …), how many references it had, and the rating you give it. Never the question's words or Aqeel's answer.</li>
+  <li><strong>The app's interface language</strong>.</li>
+  <li>What Firebase adds itself: the app version, the phone's model, operating system and language, the country or region worked out by Google from a shortened (masked) IP address, session and engagement times, and a random identifier created for this installation of the app (the app-instance ID). It is not your name, phone number, e-mail or advertising ID, and it is not linked to any account.</li>
+</ul>
+<p><strong>Never sent:</strong> anything you type or say (search words, questions to Aqeel, notes), Aqeel's answers and your chat history, which surah, hadith or page you read, your location or city, barcodes, photos, or your prayer, dhikr and other worship records.</p>
+<p><strong>No advertising:</strong> the advertising ID is not collected (the Android permission for it is removed), ad personalisation and Google signals are off, and the data is not used for advertising or shared with advertisers. Statistics are sent only by released versions of the app. Google keeps them for the retention period we set in Firebase, then deletes them.</p>
+
+<h2>8. Children</h2>
+<p>The app does not knowingly collect personal information from anyone, including children. The usage statistics in section 7 contain nothing a person types or says, and no name, contact details or advertising ID.</p>
+
+<h2>9. Your choices</h2>
+<p>You can turn the usage statistics off in Settings → About the app (section 7), and deny or withdraw the location, microphone, camera, notification and Do Not Disturb permissions at any time in your phone's settings, and delete Aqeel's history and memory in its settings. Uninstalling the app stops the usage statistics (section 7); because they are not linked to your name or any account, we cannot pick out yours, and Google deletes them at the end of the retention period. Uninstalling also deletes all of the app's data from your phone, except the files in a downloads folder you chose yourself, which you can delete from your phone's file manager.</p>
+
+<h2>10. Changes</h2>
+<p>If this policy changes, we will update this page and the effective date above.</p>
+
+<h2>11. Contact</h2>
+<p>Questions: <a href="mailto:aqeelmumtaz888@gmail.com">aqeelmumtaz888@gmail.com</a></p>
+
+<div class="ur">
+<h2>رازداری کی پالیسی (خلاصہ)</h2>
+<p>اپنا دین میں نہ کوئی اکاؤنٹ ہے، نہ اشتہار۔ ایپ کو بہتر بنانے کے لیے استعمال کے اعداد و شمار (کون سی سکرین اور کون سا فیچر کھولا گیا، اور ایپ کی زبان) Google Analytics for Firebase کو جاتے ہیں؛ یہ آپ کے نام یا کسی اکاؤنٹ سے نہیں جڑے۔ یہ ترتیبات → ایپ کے بارے میں سے کبھی بھی بند کیے جا سکتے ہیں، اور یورپی یونین، برطانیہ اور سوئٹزرلینڈ میں آپ کی اجازت کے بغیر نہیں بھیجے جاتے۔ آپ جو کچھ لکھیں یا بولیں وہ کبھی نہیں جاتا — نہ تلاش کے الفاظ، نہ عقیل سے پوچھے گئے سوال، نہ عقیل کے جواب، گفتگو کی تاریخ، نوٹس، پڑھا ہوا، مقام، اور نہ عبادات کا ریکارڈ؛ اور اشتہاری شناخت (Advertising ID) استعمال نہیں ہوتی۔ عقیل (اے آئی) آپ کے فون پر ہی چلتا ہے؛ جواب اور گفتگو فون سے باہر نہیں جاتے۔ بک مارکس، تسبیح کی گنتی اور ترتیبات صرف آپ کے فون میں رہتی ہیں۔ نماز کے اوقات اور قبلہ کا حساب فون میں ہوتا ہے؛ شہر کا نام معلوم کرنے کے لیے مقام ایک بار BigDataCloud کو، اور موسم کے لیے تقریباً ایک کلومیٹر تک گول کیا گیا مقام Open-Meteo کو بھیجا جاتا ہے — نام یا کوئی شناخت ساتھ نہیں جاتی۔ پہلی بار ایپ کھلنے پر زبان تجویز کرنے کے لیے محفوظ کنکشن پر صرف ملک اور علاقہ معلوم کیا جاتا ہے (BigDataCloud)۔ «میرے پسندیدہ» میں چینل یا ویڈیو شامل کرنے پر صرف اس کا لنک یوٹیوب کو جاتا ہے تاکہ عنوان اور نئی ویڈیوز معلوم ہوں؛ آپ کی پسندیدہ فہرست فون میں ہی رہتی ہے۔ آواز سے سوال کی ریکارڈنگ فون میں ہی سنی جاتی ہے اور فوراً مٹا دی جاتی ہے۔ کیمرہ (قبلہ، نیا چاند، مسجد کے اوقات کا بورڈ، حلال لیبل، بارکوڈ) صرف آپ کے کھولنے پر چلتا ہے؛ تصویر فون میں ہی پڑھی جاتی ہے اور کہیں نہیں بھیجی جاتی۔ بارکوڈ سے پراڈکٹ تلاش کرنے پر صرف بارکوڈ کے نمبر Open Food Facts کو جاتے ہیں؛ «قریبی مساجد اور حلال کھانا» کا نقشہ کھولنے پر آپ کا مقام OpenStreetMap کے سرورز کو بھیجا جاتا ہے۔ یہ دونوں صرف انٹرنیٹ کے ساتھ اور آپ کے کھولنے پر چلتے ہیں۔ مسجد موڈ کے لیے «ڈسٹرب نہ کریں» کی اجازت صرف جماعت کے وقت فون خاموش کرنے کے لیے لی جاتی ہے۔ تراجم، تلاوت، تفسیر، اے آئی ماڈل اور ویڈیوز اوپر دی گئی ویب سائٹس سے محفوظ (HTTPS) کنکشن پر آتے ہیں۔ عقیل کے کسی جواب پر 👎 کی رپورٹ صرف آپ کے «بھیجیں» دبانے پر سوال اور جواب کے ساتھ ہمیں جاتی ہے۔ رابطہ: <a href="mailto:aqeelmumtaz888@gmail.com">aqeelmumtaz888@gmail.com</a></p>
+</div>
+</body>
+</html>
