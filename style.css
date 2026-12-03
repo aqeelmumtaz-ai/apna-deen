@@ -1,0 +1,157 @@
+/* apnadeen.com: shared styles for the landing pages (English and Urdu). */
+:root {
+  --green-900: #072a1d;
+  --green-800: #0b3d2a;
+  --green-700: #145329;
+  --green-600: #1d6b3a;
+  --green-50: #f2f7f3;
+  --gold: #e9c46a;
+  --gold-600: #c9a227;
+  --ink: #1d2a22;
+  --muted: #5b6b61;
+  --line: #dfe8e2;
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--green-700); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+/* Urdu page */
+html[lang="ur"] body { font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Noto Naskh Arabic", serif; font-size: 18px; line-height: 2.1; }
+html[lang="ur"] h1, html[lang="ur"] h2, html[lang="ur"] h3 { line-height: 1.9; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+
+/* Header */
+.top {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(7, 42, 29, .92); backdrop-filter: saturate(1.4) blur(10px);
+  color: #fff;
+}
+.top .wrap { display: flex; align-items: center; gap: 14px; height: 64px; }
+.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; font-size: 19px; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.brand .ur-name { color: var(--gold); font-family: "Noto Nastaliq Urdu", serif; font-weight: 400; font-size: 17px; }
+.top nav { margin-inline-start: auto; display: flex; align-items: center; gap: 18px; }
+.top nav a { color: #e8efe9; text-decoration: none; font-size: 15px; }
+.top nav a:hover { color: var(--gold); }
+.top .lang { border: 1px solid rgba(233, 196, 106, .6); border-radius: 999px; padding: 3px 12px; color: var(--gold); }
+@media (max-width: 760px) { .top nav .hide-sm { display: none; } }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 13px 22px; border-radius: 999px;
+  font-weight: 700; font-size: 17px; text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover { transform: translateY(-1px); }
+.btn-play { background: var(--gold); color: var(--green-900); box-shadow: 0 8px 24px rgba(233, 196, 106, .28); }
+.btn-play svg { width: 22px; height: 22px; }
+.btn-ghost { color: #fff; border: 1px solid rgba(255, 255, 255, .35); }
+
+/* Hero */
+.hero {
+  color: #fff;
+  background:
+    radial-gradient(1100px 520px at 85% 0%, rgba(233, 196, 106, .14), transparent 60%),
+    linear-gradient(160deg, var(--green-800), var(--green-900) 70%);
+  overflow: hidden;
+}
+.hero .wrap { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; padding-top: 56px; padding-bottom: 0; }
+.hero h1 { font-size: clamp(34px, 5vw, 54px); line-height: 1.12; margin: 14px 0 16px; letter-spacing: -.5px; }
+.hero h1 .gold { color: var(--gold); }
+.hero .lead { font-size: 19px; color: #d7e4db; max-width: 34em; }
+.hero .kicker { display: inline-flex; align-items: center; gap: 10px; color: var(--gold); font-weight: 600; font-size: 15px; }
+.hero .kicker img { width: 30px; height: 30px; border-radius: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 28px; padding: 0; list-style: none; }
+.chips li { background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); border-radius: 999px; padding: 5px 13px; font-size: 14.5px; }
+.chips li b { color: var(--gold); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 56px; }
+.cta-row small { color: #a9bfb1; font-size: 13.5px; width: 100%; }
+.hero-shot { align-self: end; }
+.hero-shot img { width: 100%; max-width: 380px; margin-inline: auto; border-radius: 26px 26px 0 0; box-shadow: 0 -10px 60px rgba(0, 0, 0, .35); }
+html[lang="ur"] .hero h1 { line-height: 1.75; letter-spacing: 0; }
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: 1fr; padding-top: 36px; }
+  .hero-shot img { max-width: 300px; }
+}
+
+/* Promise strip */
+.promise { background: var(--green-50); border-bottom: 1px solid var(--line); }
+.promise ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; list-style: none; margin: 0; padding: 26px 0; }
+.promise li { display: flex; gap: 12px; align-items: flex-start; }
+.promise .ico { font-size: 26px; line-height: 1; }
+.promise b { display: block; color: var(--green-700); }
+.promise span { color: var(--muted); font-size: 15px; }
+@media (max-width: 860px) { .promise ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .promise ul { grid-template-columns: 1fr; } }
+
+/* Sections */
+section { padding: 72px 0; }
+.eyebrow { color: var(--gold-600); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; margin: 0; }
+html[lang="ur"] .eyebrow { letter-spacing: 0; font-size: 16px; }
+h2 { font-size: clamp(27px, 3.4vw, 38px); line-height: 1.2; margin: 6px 0 12px; color: var(--green-800); }
+.sub { color: var(--muted); max-width: 44em; margin: 0 0 36px; }
+
+/* Features */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+.card { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; background: #fff; transition: box-shadow .2s ease, transform .2s ease; }
+.card:hover { box-shadow: 0 12px 32px rgba(20, 83, 41, .09); transform: translateY(-2px); }
+.card .ico { font-size: 30px; }
+.card h3 { margin: 8px 0 6px; font-size: 19px; color: var(--green-800); }
+.card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+
+/* Aqeel */
+.ai { background: linear-gradient(160deg, var(--green-800), var(--green-900)); color: #fff; }
+.ai .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+.ai h2 { color: #fff; }
+.ai .sub { color: #c9d9cf; }
+.ai ul { padding-inline-start: 20px; color: #e3ece6; }
+.ai li { margin: 6px 0; }
+.chat { background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); border-radius: 22px; padding: 20px; }
+.bubble { border-radius: 16px; padding: 12px 15px; margin: 8px 0; font-size: 15.5px; max-width: 88%; }
+.bubble.q { background: var(--gold); color: var(--green-900); margin-inline-start: auto; }
+.bubble.a { background: rgba(255, 255, 255, .1); }
+.bubble .ref { display: block; margin-top: 6px; color: var(--gold); font-size: 13.5px; }
+.chat .note { color: #9fb6a7; font-size: 13px; margin: 10px 4px 0; }
+@media (max-width: 860px) { .ai .wrap { grid-template-columns: 1fr; } }
+
+/* Screenshots */
+.shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 22px 18px; margin: 0 -22px; }
+.shots img { flex: 0 0 auto; width: 230px; border-radius: 20px; scroll-snap-align: start; box-shadow: 0 8px 26px rgba(0, 0, 0, .12); }
+
+/* Languages */
+.langs { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.langs li { border: 1px solid var(--line); background: var(--green-50); border-radius: 999px; padding: 4px 12px; font-size: 15px; }
+
+/* FAQ */
+.faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.faq summary { cursor: pointer; font-weight: 700; color: var(--green-800); font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--gold-600); font-size: 24px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq p { color: var(--muted); margin: 10px 0 0; }
+
+/* Final CTA */
+.final { text-align: center; background: var(--green-50); }
+.final img { width: 84px; height: 84px; border-radius: 20px; margin: 0 auto 14px; }
+.final .btn { margin-top: 14px; }
+
+/* Footer */
+footer { background: var(--green-900); color: #b9cbbf; font-size: 15px; padding: 34px 0; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 14px 26px; align-items: center; justify-content: space-between; }
+footer a { color: #e8efe9; text-decoration: none; }
+footer a:hover { color: var(--gold); }
+footer nav { display: flex; flex-wrap: wrap; gap: 18px; }
+
+/* Arabic (duas, ayahs) in a Naskh face, not Nastaliq */
+:lang(ar) { font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", serif; font-size: 1.08em; }

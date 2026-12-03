@@ -1,0 +1,8 @@
+/* Noto Nastaliq Urdu (SIL Open Font License 1.1, https://openfontlicense.org), cut down to the letters these pages
+   use. Regenerate fonts/nastaliq-ur.woff2 when new Urdu text is added (see README.md). */
+@font-face {
+  font-family: "Noto Nastaliq Urdu";
+  src: url("/fonts/nastaliq-ur.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
