@@ -7,6 +7,7 @@ https://apnadeen.com (domain setup: `docs/domain/apnadeen.com.md` in the app rep
 |---|---|
 | `index.html` | Landing page, English |
 | `ur/index.html` | Landing page, Urdu |
+| `about/`, `sources/` (and `ur/about/`, `ur/sources/`) | About page and Sources and methods page |
 | `privacy.html`, `terms.html` | Privacy policy and terms of use (linked from the app and Google Play) |
 | `style.css` | Styles shared by the landing pages |
 | `fonts/` | Noto Nastaliq Urdu (SIL Open Font License 1.1), cut down to the letters the pages use |
@@ -29,8 +30,11 @@ The Urdu font only contains the letters the pages already use. If new Urdu text 
 fontTools (`pip install fonttools brotli`):
 
 ```bash
-python3 -c "import re;t=open('ur/index.html').read()+open('index.html').read();print(''.join(sorted({c for c in t if '؀'<=c<='ۿ' or 'ﭐ'<=c<='﻿'}))+' 0123456789.,:()-۰۱۲۳۴۵۶۷۸۹«»،؛؟۔')" > /tmp/chars.txt
+python3 -c "import re;import glob;t=''.join(open(f).read() for f in glob.glob('**/*.html',recursive=True));print(''.join(sorted({c for c in t if '؀'<=c<='ۿ' or 'ﭐ'<=c<='﻿'}))+' 0123456789.,:()-۰۱۲۳۴۵۶۷۸۹«»،؛؟۔')" > /tmp/chars.txt
 pyftsubset NotoNastaliqUrdu.ttf --text-file=/tmp/chars.txt --layout-features='*' --name-IDs='*' --name-languages='*' --flavor=woff2 --output-file=fonts/nastaliq-ur.woff2
 ```
 
 Update `lastmod` in `sitemap.xml` when a page changes.
+
+Google Play buttons carry a tag (`&referrer=utm_source%3Dapnadeen.com%26utm_medium%3Dwebsite%26utm_campaign%3D<page>`) so
+Play Console shows installs that came from each page; give new pages their own `utm_campaign`.
