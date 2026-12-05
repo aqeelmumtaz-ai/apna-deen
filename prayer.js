@@ -8,7 +8,7 @@
   if (!card || !uiEl || !window.fetch || !window.Intl) return;
   var ui = JSON.parse(uiEl.textContent);
   var KEYS = ['fajr', 'sunrise', 'dhuhr', 'asr_1', 'asr_2', 'maghrib', 'isha'];
-  var DIG = { latn: '0123456789', arabext: '۰۱۲۳۴۵۶۷۸۹', beng: '০১২৩৪৫৬৭৮৯' }[ui.digits] || '0123456789';
+  var DIG = { latn: '0123456789', arabext: '۰۱۲۳۴۵۶۷۸۹', beng: '০১২৩৪৫৬৭৮৯', arab: '٠١٢٣٤٥٦٧٨٩' }[ui.digits] || '0123456789';
 
   function num(x) { return String(x).replace(/[0-9]/g, function (c) { return DIG[+c]; }); }
   function pad(n) { return n < 10 ? '0' + n : '' + n; }

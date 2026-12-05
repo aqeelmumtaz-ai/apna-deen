@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "pk.apnaislam.app",
+      "sha256_cert_fingerprints": [
+        "03:FF:07:6A:18:34:08:0D:98:EB:7F:54:0E:53:A5:B3:A8:99:36:8D:94:38:CC:9C:E3:66:2A:BF:ED:CF:52:A1",
+        "19:6E:48:F8:2F:C6:61:46:24:62:A6:7F:D6:9E:59:4B:9B:E4:45:0E:58:D4:80:6D:16:61:F0:6F:7F:17:30:98"
+      ]
+    }
+  }
+]
