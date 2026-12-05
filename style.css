@@ -197,7 +197,12 @@ html[lang="ur"] .page-head h1 { line-height: 1.8; }
 .grid.small .card { text-decoration: none; padding: 16px 18px; }
 .grid.small .card h3 { font-size: 16px; }
 .card h3 a { color: inherit; text-decoration: none; }
-.card h3 a:hover { color: var(--green-600); text-decoration: underline; }
+/* The whole card opens the feature page: the heading's link is stretched over the card */
+.card:has(h3 a) { position: relative; cursor: pointer; }
+.card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.card:has(h3 a):hover h3 a { color: var(--green-600); text-decoration: underline; }
+.card:has(h3 a:focus-visible) { outline: 3px solid var(--gold); outline-offset: 2px; }
+.card h3 a:focus-visible { outline: none; }
 @media (max-width: 860px) { .feature-top { grid-template-columns: 1fr; } .feature-shot { max-width: 260px; } }
 
 /* Arabic-script languages other than Urdu, and Thaana */
