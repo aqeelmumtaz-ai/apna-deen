@@ -204,3 +204,40 @@ html[lang="ur"] .page-head h1 { line-height: 1.8; }
 html[lang="fa"] body, html[lang="ps"] body, html[lang="sd"] body, html[lang="ug"] body { font-family: "Noto Naskh Arabic", "Geeza Pro", Tahoma, serif; font-size: 18px; line-height: 1.95; }
 html[lang="dv"] body { font-family: "MV Waheed", "Noto Sans Thaana", "MV Boli", sans-serif; font-size: 18px; line-height: 1.9; }
 html[dir="rtl"] .hero h1, html[dir="rtl"] h2 { letter-spacing: 0; }
+
+/* Prayer-time and Ramadan pages (tool/web/prayer_pages.py) */
+.btn-line { color: var(--green-800); border: 1px solid var(--green-600); background: #fff; }
+.pt-today-wrap { padding-bottom: 28px; }
+.pt-card { background: linear-gradient(160deg, var(--green-800), var(--green-900)); color: #fff; border-radius: 22px; padding: 22px 24px 18px; max-width: 760px; box-shadow: 0 14px 40px rgba(7, 42, 29, .18); }
+.pt-date { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; align-items: baseline; }
+.pt-date b { font-size: 19px; }
+.pt-date span { color: var(--gold); }
+.pt-next { margin: 6px 0 0; min-height: 1.5em; color: #d7e4db; }
+.pt-times { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.pt-times li { background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .12); border-radius: 14px; padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+.pt-times li span { font-size: 14px; color: #c8d9cd; }
+.pt-times li b { font-size: 22px; font-variant-numeric: tabular-nums; }
+.pt-times li.next { background: var(--gold); color: var(--green-900); border-color: var(--gold); }
+.pt-times li.next span { color: var(--green-800); }
+.pt-ramadan { margin: 18px 0 0; }
+.pt-month-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.pt-nav button { font: inherit; font-size: 22px; line-height: 1; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--green-50); color: var(--green-800); cursor: pointer; margin-inline-start: 6px; }
+.pt-nav button[hidden] { display: none; }
+html[dir="rtl"] .pt-nav { transform: scaleX(-1); }
+.pt-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--line); border-radius: 14px; }
+.pt-table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 15px; white-space: nowrap; }
+.pt-table th, .pt-table td { padding: 8px 10px; text-align: center; border-bottom: 1px solid var(--line); }
+.pt-table thead th { background: var(--green-800); color: #fff; font-weight: 600; position: sticky; top: 0; }
+.pt-table tbody th { text-align: start; font-weight: 600; color: var(--green-800); }
+.pt-table tbody th small { color: #6b7d71; font-weight: 400; }
+.pt-table tbody tr:nth-child(even) { background: var(--green-50); }
+.pt-table tr.today { background: #fff6dc !important; outline: 2px solid var(--gold); outline-offset: -2px; }
+.pt-ramadan-table { font-size: 16px; }
+.pt-eid { font-weight: 700; color: var(--green-800); margin: 18px 0 6px; }
+.pt-note { color: #4a5b50; max-width: 52em; }
+.pt-cities { list-style: none; padding: 0; margin: 8px 0 26px; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+.pt-cities a { display: block; padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--green-50); text-decoration: none; }
+.pt-cities a:hover { border-color: var(--green-600); }
+@media (max-width: 640px) { .pt-times { grid-template-columns: 1fr 1fr; } .pt-times li b { font-size: 19px; } .pt-table { font-size: 14px; } .pt-table th, .pt-table td { padding: 7px 7px; } }
+.brand { white-space: nowrap; }
+@media (max-width: 400px) { .langmenu summary span { display: none; } }
