@@ -314,6 +314,12 @@ html[lang="ar"] .ayah .tr { font-size: 20px; line-height: 1.9; }
 .dua-part .an { font-size: .8em; color: var(--gold-600); }
 .dua-part h3 { margin: 6px 0 4px; font-size: 15px; color: var(--gold-600); text-transform: uppercase; letter-spacing: .04em; }
 html[dir="rtl"] .dua-part h3 { text-transform: none; letter-spacing: 0; }
+/* How the dua is said, in the reader's letters (tool/web/translit.py) */
+.dua-part .pron { margin: 0 0 6px; font-size: 19px; line-height: 1.7; color: var(--green-800); font-weight: 600; }
+html[lang="bn"] .dua-part .pron, html[lang="hi"] .dua-part .pron { font-size: 20px; }
+/* An ayah whose dua is only part of it: the dua's words in full colour, the rest of the ayah dimmed */
+.dua-part.marked .ar { color: #9aa89f; }
+.dua-part.marked .ar .dw { color: #10261a; font-weight: inherit; }
 .dua-part .tr { margin: 0; font-size: 18px; color: #26362c; }
 html[lang="ur"] .dua-part .tr { font-size: 20px; line-height: 2.1; }
 html[lang="ar"] .dua-part .tr { font-size: 20px; line-height: 1.9; }
