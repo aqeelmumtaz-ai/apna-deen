@@ -285,6 +285,14 @@ html[lang="ur"] .ayah .tr { font-size: 19px; line-height: 2.1; }
 html[lang="ar"] .ayah .tr { font-size: 20px; line-height: 1.9; }
 .ayah .tr sup { color: var(--gold-600); font-size: .7em; }
 .ayah .fn { margin: 6px 0 0; font-size: 14px; color: #5a6b60; }
+/* Note marks link to their note and back; references like 2:19 link to that ayah. The target is kept clear of the
+   sticky header and briefly marked. */
+.ayah sup a { color: var(--gold-600); text-decoration: none; padding: 0 1px; }
+.ayah sup a:hover, .ayah sup a:focus-visible { text-decoration: underline; }
+.ayah .fn a { color: var(--green-700); }
+.ayah, .ayah .fn, .ayah sup a { scroll-margin-top: 80px; }
+.ayah .fn:target { background: #fff6d8; border-radius: 6px; box-shadow: 0 0 0 4px #fff6d8; }
+.ayah:target { background: linear-gradient(90deg, #fffbea, transparent 70%); }
 .muted { color: #6b7d71; font-size: .92em; }
 .surah-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; margin: 26px 0 0; }
 .surah-nav a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--green-50); text-decoration: none; }
