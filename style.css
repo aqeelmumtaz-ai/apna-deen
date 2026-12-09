@@ -158,8 +158,10 @@ footer .social a { display: inline-flex; width: 40px; height: 40px; align-items:
 footer .social a:hover { background: rgba(255,255,255,.16); }
 footer .social svg { width: 20px; height: 20px; }
 
-/* Arabic (duas, ayahs) in a Naskh face, not Nastaliq */
-:lang(ar) { font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", "Traditional Arabic", serif; font-size: 1.08em; }
+/* Arabic inside another language's page (a dua line, a name): the app's Naskh (Noto Naskh Arabic), a step larger.
+   Only on the element that carries lang="ar" (no compounding in nested elements), and with no specificity, so the
+   Quran and dua classes below keep their own fonts and sizes. */
+:where(html:not([lang="ar"])) :where([lang="ar"]) { font-family: "Noto Naskh Arabic", "Geeza Pro", serif; font-size: 1.08em; }
 
 /* Text pages (About, Sources) */
 .page-head { background: linear-gradient(160deg, var(--green-800), var(--green-900)); color: #fff; padding: 52px 0 40px; }
@@ -211,9 +213,13 @@ html[lang="ur"] .page-head h1 { line-height: 1.8; }
 @media (max-width: 860px) { .feature-top { grid-template-columns: 1fr; } .feature-shot { max-width: 260px; } }
 
 /* Arabic-script languages other than Urdu, and Thaana */
-html[lang="fa"] body, html[lang="ps"] body, html[lang="sd"] body, html[lang="ug"] body { font-family: "Noto Naskh Arabic", "Geeza Pro", Tahoma, serif; font-size: 18px; line-height: 1.95; }
+html[lang="ar"] body, html[lang="fa"] body, html[lang="ps"] body, html[lang="sd"] body, html[lang="ug"] body { font-family: "Noto Naskh Arabic", "Geeza Pro", Tahoma, serif; font-size: 18px; line-height: 1.95; }
 html[lang="dv"] body { font-family: "MV Waheed", "Noto Sans Thaana", "MV Boli", sans-serif; font-size: 18px; line-height: 1.9; }
 html[dir="rtl"] .hero h1, html[dir="rtl"] h2 { letter-spacing: 0; }
+/* Arabic pages, as in the app: Noto Naskh Arabic throughout, with room above and below the vowel marks */
+html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { line-height: 1.6; }
+html[lang="ar"] .hero h1 { line-height: 1.5; }
+html[lang="ar"] .card p, html[lang="ar"] .faq p { font-size: 17px; line-height: 1.9; }
 
 /* Prayer-time and Ramadan pages (tool/web/prayer_pages.py) */
 .btn-line { color: var(--green-800); border: 1px solid var(--green-600); background: #fff; }
@@ -262,12 +268,14 @@ html[dir="rtl"] .pt-nav { transform: scaleX(-1); }
 .ayah { position: relative; border-bottom: 1px solid var(--line); padding: 18px 0 16px; padding-inline-start: 46px; }
 .ayah-no { position: absolute; inset-inline-start: 0; top: 22px; width: 34px; height: 34px; border-radius: 50%; background: var(--green-50); border: 1px solid var(--line); display: grid; place-items: center; font-size: 13px; color: var(--green-800); text-decoration: none; }
 .ayah .ar { text-align: right; margin: 0 0 10px; color: #10261a; }
-.ayah .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 30px; line-height: 2.3; }
-.ayah .ar.uthmani { font-family: "Amiri Quran", serif; font-size: 30px; line-height: 2.2; }
+.ayah .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 30px; line-height: 2.55; }
+.ayah .ar.uthmani { font-family: "Amiri Quran", serif; font-size: 30px; line-height: 2.8; }
 .ayah .an { font-size: .8em; color: var(--gold-600); }
 .ayah .sajdah { color: var(--gold-600); }
 .ayah .tr { margin: 0; font-size: 17px; color: #26362c; }
 html[lang="ur"] .ayah .tr { font-size: 19px; line-height: 2.1; }
+/* Tafsir al-Muyassar under each ayah, as in the app's tafsir screen: Naskh, a size up, line height 1.9 */
+html[lang="ar"] .ayah .tr { font-size: 20px; line-height: 1.9; }
 .ayah .tr sup { color: var(--gold-600); font-size: .7em; }
 .ayah .fn { margin: 6px 0 0; font-size: 14px; color: #5a6b60; }
 .muted { color: #6b7d71; font-size: .92em; }
@@ -286,13 +294,14 @@ html[lang="ur"] .ayah .tr { font-size: 19px; line-height: 2.1; }
 .dua-text .wrap { max-width: 860px; }
 .dua-part { border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; margin: 0 0 18px; background: #fff; }
 .dua-part .ar { text-align: right; margin: 0 0 12px; color: #10261a; }
-.dua-part .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 30px; line-height: 2.3; }
-.dua-part .ar.uthmani { font-family: "Amiri Quran", serif; font-size: 30px; line-height: 2.2; }
+.dua-part .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 30px; line-height: 2.55; }
+.dua-part .ar.uthmani { font-family: "Amiri Quran", serif; font-size: 30px; line-height: 2.8; }
 .dua-part .an { font-size: .8em; color: var(--gold-600); }
 .dua-part h3 { margin: 6px 0 4px; font-size: 15px; color: var(--gold-600); text-transform: uppercase; letter-spacing: .04em; }
 html[dir="rtl"] .dua-part h3 { text-transform: none; letter-spacing: 0; }
 .dua-part .tr { margin: 0; font-size: 18px; color: #26362c; }
 html[lang="ur"] .dua-part .tr { font-size: 20px; line-height: 2.1; }
+html[lang="ar"] .dua-part .tr { font-size: 20px; line-height: 1.9; }
 .dua-part .tr sup { color: var(--gold-600); font-size: .7em; }
 .dua-part .fn { display: block; margin-top: 6px; font-size: 14px; color: #5a6b60; }
 .dua-src { margin: 14px 0 0; font-size: 15px; color: #33443a; }
@@ -304,8 +313,8 @@ html[lang="ur"] .dua-part .tr { font-size: 20px; line-height: 2.1; }
 .g-part { color: var(--gold); font-weight: 600; margin: 0 0 6px !important; }
 .g-quote { border-inline-start: 4px solid var(--gold); background: var(--green-50); border-radius: 12px; padding: 14px 18px; margin: 16px 0; }
 .g-quote .ar { text-align: right; margin: 0 0 8px; color: #10261a; }
-.g-quote .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 26px; line-height: 2.2; }
-.g-quote .ar.uthmani { font-family: "Amiri Quran", serif; font-size: 26px; line-height: 2.1; }
+.g-quote .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 26px; line-height: 2.55; }
+.g-quote .ar.uthmani { font-family: "Amiri Quran", serif; font-size: 26px; line-height: 2.8; }
 .g-quote .ar .sep { font-family: "Noto Naskh Arabic", "Geeza Pro", serif; font-size: .8em; }
 .g-quote .an { font-size: .8em; color: var(--gold-600); }
 .g-note { margin: 4px 0; color: #26362c; }
@@ -318,7 +327,7 @@ html[lang="ur"] .dua-part .tr { font-size: 20px; line-height: 2.1; }
 .g-list li { margin: 6px 0; }
 .g-step { border-bottom: 1px solid var(--line); padding: 8px 0 12px; }
 .g-step h3 { color: var(--green-800); margin: 10px 0 4px; }
-.g-step .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 26px; line-height: 2.2; text-align: right; margin: 4px 0; }
+.g-step .ar.indopak { font-family: "KFGQPC Nastaleeq", serif; font-size: 26px; line-height: 2.55; text-align: right; margin: 4px 0; }
 .g-contents { padding: 0; list-style: none; counter-reset: none; }
 .g-contents li a { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; text-decoration: none; }
 .g-contents li a span { min-width: 30px; height: 30px; border-radius: 50%; background: var(--green-50); display: grid; place-items: center; font-size: 13px; color: var(--green-800); }
