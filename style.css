@@ -158,6 +158,12 @@ footer .social a { display: inline-flex; width: 40px; height: 40px; align-items:
 footer .social a:hover { background: rgba(255,255,255,.16); }
 footer .social svg { width: 20px; height: 20px; }
 
+/* Right-to-left text inside a page is set here by its language, never with a dir="rtl" attribute: the "Nastaleeq"
+   Chrome extension, common among Urdu readers, forces its own Mehr font and size (!important) on every [dir="rtl"]
+   element, which would take the app's Quran fonts, ayah circles and waqf signs away. Only <html> keeps dir. */
+:where(body [lang="ar"], body [lang="ur"], body [lang="fa"], body [lang="ps"], body [lang="sd"], body [lang="ug"],
+  body [lang="dv"], body [lang="ckb"]) { direction: rtl; unicode-bidi: isolate; }
+
 /* Arabic inside another language's page (a dua line, a name): the app's Naskh (Noto Naskh Arabic), a step larger.
    Only on the element that carries lang="ar" (no compounding in nested elements), and with no specificity, so the
    Quran and dua classes below keep their own fonts and sizes. */
@@ -264,7 +270,8 @@ html[dir="rtl"] .pt-nav { transform: scaleX(-1); }
 @font-face { font-family: "Amiri Quran"; src: url("/fonts/AmiriQuran.ttf") format("truetype"); font-display: swap; }
 .surah-ar { font-family: "Amiri Quran", "Noto Naskh Arabic", serif; font-weight: 400; color: var(--gold); margin-inline-start: 10px; font-size: .8em; }
 .quran-text .wrap { max-width: 900px; }
-.bismillah { font-family: "KFGQPC Nastaleeq", serif; font-size: 34px; text-align: center; color: var(--green-800); margin: 0 0 24px; line-height: 2.2; }
+.bismillah { font-family: "KFGQPC Nastaleeq", serif; font-size: 34px; text-align: center; color: var(--green-800); margin: 0 0 24px; line-height: 2.55; }
+.bismillah.uthmani { font-family: "Amiri Quran", serif; line-height: 2.8; }
 .ayah { position: relative; border-bottom: 1px solid var(--line); padding: 18px 0 16px; padding-inline-start: 46px; }
 .ayah-no { position: absolute; inset-inline-start: 0; top: 22px; width: 34px; height: 34px; border-radius: 50%; background: var(--green-50); border: 1px solid var(--line); display: grid; place-items: center; font-size: 13px; color: var(--green-800); text-decoration: none; }
 .ayah .ar { text-align: right; margin: 0 0 10px; color: #10261a; }
