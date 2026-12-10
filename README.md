@@ -14,6 +14,7 @@ https://apnadeen.com (domain setup: `docs/domain/apnadeen.com.md` in the app rep
 | `img/` | Screenshots, icons and social-preview images (from the Play Store graphics) |
 | `404.html`, `robots.txt`, `sitemap.xml` | Not-found page and files for search engines |
 | `CNAME` | Tells GitHub Pages to serve the site at `apnadeen.com`. Don't delete it |
+| `data/hadeethenc/` | HadeethEnc.com hadiths with explanations, one gzipped JSON per app language, downloaded by the app; written by `tool/hadeethenc/build.py publish` in the app repository. Text unchanged, as HadeethEnc's terms require |
 
 Plain HTML and CSS: no build step. Preview locally with
 

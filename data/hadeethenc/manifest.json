@@ -1,0 +1,210 @@
+{
+ "source": "HadeethEnc.com",
+ "source_url": "https://hadeethenc.com",
+ "publisher": "Islamic Content Service Association in Languages (IslamHouse.com)",
+ "terms": "https://github.com/IslamHouse-API/multilingual-quran-hadith-islamic-content-database-api-hub",
+ "note": "Text as published by HadeethEnc.com, unchanged. Corrections go to HadeethEnc.com.",
+ "fetched": "2026-12-10",
+ "hadiths": 2313,
+ "files": {
+  "am.json.gz": {
+   "bytes": 542717,
+   "sha256": "2507a72f5f6627f425e683f5aadfe62f50e4e679e13d926dea2ea821fdbd9c08",
+   "hadiths": 779
+  },
+  "ar.json.gz": {
+   "bytes": 1788400,
+   "sha256": "e39409925e7cff322f307aee4ecfef10feb0726bc5f494a2eef7044c6c9e501f",
+   "hadiths": 2313
+  },
+  "az.json.gz": {
+   "bytes": 263514,
+   "sha256": "4bba2136219f737f612cafb9f44630aed751c7a76141cf11bd964cc000838b10",
+   "hadiths": 475
+  },
+  "bg.json.gz": {
+   "bytes": 91920,
+   "sha256": "b73d4ef723d9338f482774d51fe1429de8889acf6f22953095f014ab4e79cdf0",
+   "hadiths": 182
+  },
+  "bn.json.gz": {
+   "bytes": 1376850,
+   "sha256": "5bfa0b86e0f4e82dd66eb13885fdd02b86df1afb0bde8bc12defe48e106fb3e9",
+   "hadiths": 1917
+  },
+  "bs.json.gz": {
+   "bytes": 1225794,
+   "sha256": "09e467e1b8ffd07298a4a2575c4d3e07a9adc62490d58b24b3591b42ed50b42a",
+   "hadiths": 2311
+  },
+  "cs.json.gz": {
+   "bytes": 239951,
+   "sha256": "15b0195d3dbd1278b9901095b49bdb2e807c2a17b7aa74b7850fa586e56f4329",
+   "hadiths": 478
+  },
+  "de.json.gz": {
+   "bytes": 396430,
+   "sha256": "50ccb528cf90c510a92006728d1728ce8fb400ce0e5db925b381a8c1f49518fb",
+   "hadiths": 622
+  },
+  "en.json.gz": {
+   "bytes": 1220159,
+   "sha256": "08818d2b60376db74b4a1ed5d7bb0a4e65bb15ec37ceeb0c7312a2a4ade33032",
+   "hadiths": 2313
+  },
+  "es.json.gz": {
+   "bytes": 1013116,
+   "sha256": "70e95b0e510bf7c608e33c00024430fc2d8226ec408185db3a79662d2c74e298",
+   "hadiths": 1946
+  },
+  "fa.json.gz": {
+   "bytes": 1602200,
+   "sha256": "61d14dd1445617e2dd1a182c3b96b9e4994e67113d92e2d989f8c79c8361fb7e",
+   "hadiths": 2260
+  },
+  "fr.json.gz": {
+   "bytes": 1032912,
+   "sha256": "7602e666f9179e1608fbcb3990a90a69d5f8e851ce73dc9fee3c8b2b9d90e9da",
+   "hadiths": 1775
+  },
+  "ha.json.gz": {
+   "bytes": 708735,
+   "sha256": "88cf6087c06178f760288cb347d33fa1b73805f32c5a1ffb0ab4d8a96ef9dd2f",
+   "hadiths": 1744
+  },
+  "hi.json.gz": {
+   "bytes": 1209520,
+   "sha256": "c2ead802be6051ad72663dcd8d5df31e3531e3a8255a380e3522c18719c7ace7",
+   "hadiths": 2299
+  },
+  "id.json.gz": {
+   "bytes": 1192668,
+   "sha256": "b2aa521cd73a6289882c9e16671d40e65bd8611959257408c41780ca2c1be53b",
+   "hadiths": 2246
+  },
+  "index.json.gz": {
+   "bytes": 259279,
+   "sha256": "ebfb8dc70a9e562d0cbad574aa8bbcd5b8f87e043db661b7de04d92e3ae448f8"
+  },
+  "it.json.gz": {
+   "bytes": 148451,
+   "sha256": "4ec8c291f5c283988c5c6516d8e0b82658e7608ccb2f4cabb6a2fab88e2a7943",
+   "hadiths": 275
+  },
+  "ja.json.gz": {
+   "bytes": 157669,
+   "sha256": "66a30a53c2ca57738c00ddd6621ca31052fe36c09c3c8a72290ebc1ebfafaef6",
+   "hadiths": 281
+  },
+  "ku.json.gz": {
+   "bytes": 280949,
+   "sha256": "99349c076effd06d280ca25c37c1eb6734e02642613ca31cfe34e621c122cd03",
+   "hadiths": 419
+  },
+  "ml.json.gz": {
+   "bytes": 786434,
+   "sha256": "084582010a6b260c33d551627ccb2f03b816625ae5f17c58113b0196f4fd9059",
+   "hadiths": 920
+  },
+  "ms.json.gz": {
+   "bytes": 93418,
+   "sha256": "7d8c505b5fd2990e7e3ce88f0895b45505faf312adf2bf581b674ba26f81fde1",
+   "hadiths": 147
+  },
+  "my.json.gz": {
+   "bytes": 759395,
+   "sha256": "84e30cae9b526f8e51678369853a2687c4c3f4db680b36754284d7499a88d9a5",
+   "hadiths": 770
+  },
+  "nl.json.gz": {
+   "bytes": 541258,
+   "sha256": "5f6d5aef40e5caca56dae0207c5a7c7191c785c1ff59256b95db755814c95c40",
+   "hadiths": 842
+  },
+  "ps.json.gz": {
+   "bytes": 560065,
+   "sha256": "b076c9d97c692bbe3603b97915da8413fc49268b5d90bca7f49f3b4586d535ba",
+   "hadiths": 795
+  },
+  "pt.json.gz": {
+   "bytes": 799397,
+   "sha256": "0bdd87f110eb7addbecd5495a811851b90a7d10b8849f5df2d8561b893637940",
+   "hadiths": 1378
+  },
+  "ro.json.gz": {
+   "bytes": 504653,
+   "sha256": "943df039bf4d8247384daf54d183c00b1c7af9e227aaf8aafd3c49963171d2c0",
+   "hadiths": 768
+  },
+  "ru.json.gz": {
+   "bytes": 1587464,
+   "sha256": "9d377c82431b748ca4be0023c67445a594c2ca1a19058243c0cb692d000e4b0b",
+   "hadiths": 2236
+  },
+  "si.json.gz": {
+   "bytes": 994678,
+   "sha256": "e44a8d53f3616d8e3e712e01a247f09d8110ec01ee243307ccfc22d18285f477",
+   "hadiths": 1315
+  },
+  "so.json.gz": {
+   "bytes": 177318,
+   "sha256": "0f784ea0e8e3d9a369d3d56e12854f5a498fde90d9ded30c40b0bebfc4f072e8",
+   "hadiths": 365
+  },
+  "sq.json.gz": {
+   "bytes": 447170,
+   "sha256": "07dfc8f711f618399f86cf33cfc52c52d12e82fa37e193237ab64763d4325a50",
+   "hadiths": 735
+  },
+  "sv.json.gz": {
+   "bytes": 343064,
+   "sha256": "bc48012045aea80f16572f7444564e9aa980779295898813d2b005906bc76309",
+   "hadiths": 633
+  },
+  "sw.json.gz": {
+   "bytes": 492223,
+   "sha256": "fa1937feac5d7b0689f6503eea179852036d28f5fd7fe08281b5b09c08566575",
+   "hadiths": 917
+  },
+  "ta.json.gz": {
+   "bytes": 610299,
+   "sha256": "38a498fae58d62cf2a3313cfdd14c7968563ca7ad983807b89cf846be6b3654a",
+   "hadiths": 737
+  },
+  "tg.json.gz": {
+   "bytes": 400249,
+   "sha256": "645beb1d99ddc24fc276d4b74024ce6c17f4692bdb08f1c89fe2102a5d4c788a",
+   "hadiths": 603
+  },
+  "th.json.gz": {
+   "bytes": 689247,
+   "sha256": "7af4344bbdd9a7f0f8db948a3cd56fb1d812962c1f38aaf058ab9473d2172194",
+   "hadiths": 846
+  },
+  "tr.json.gz": {
+   "bytes": 1239693,
+   "sha256": "abed0e864c9f1d182ad950d39e5706ecb86d0b23bd10228df80db5f73eda0a11",
+   "hadiths": 2138
+  },
+  "ug.json.gz": {
+   "bytes": 601209,
+   "sha256": "fb92bbf23922841084629847b359b8b828eafe1daf39c32b0b689289fca945ec",
+   "hadiths": 1092
+  },
+  "ur.json.gz": {
+   "bytes": 1425426,
+   "sha256": "f0ed3c52452f8b347ba1ac74e599f4211f7832345b70813d97a3ccc1d93e3910",
+   "hadiths": 2207
+  },
+  "uz.json.gz": {
+   "bytes": 250112,
+   "sha256": "ffb8a4cfc0aa7b929634b60596b9443a51c40cef16f1829e241819a6fb5a77f1",
+   "hadiths": 420
+  },
+  "zh.json.gz": {
+   "bytes": 675201,
+   "sha256": "9e3e5a69ed71cf3d110cef92ce8ee303ac2ec503335e52ce9e5bcdbf7250691c",
+   "hadiths": 2241
+  }
+ }
+}
