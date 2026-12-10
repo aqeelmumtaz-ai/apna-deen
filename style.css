@@ -353,3 +353,11 @@ html[lang="ar"] .dua-part .tr { font-size: 20px; line-height: 1.9; }
 .g-contents li a { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; margin: 8px 0; text-decoration: none; }
 .g-contents li a span { min-width: 30px; height: 30px; border-radius: 50%; background: var(--green-50); display: grid; place-items: center; font-size: 13px; color: var(--green-800); }
 .g-contents li[aria-current] a { border-color: var(--gold); background: #fff8e1; }
+
+/* Surah pages: introduction above the ayahs */
+.surah-intro { padding-bottom: 0; }
+.surah-intro + .quran-text { padding-top: 24px; }
+.surah-intro h2 { margin-top: 0; }
+.surah-intro .virtues { padding-inline-start: 1.2em; }
+.surah-intro .virtues li { margin: 8px 0; }
+.surah-intro .virtues .g-src { display: block; margin-top: 2px; }
