@@ -328,6 +328,16 @@ html[lang="ar"] .dua-part .tr { font-size: 20px; line-height: 1.9; }
 .dua-src { margin: 14px 0 0; font-size: 15px; color: #33443a; }
 @media (max-width: 640px) { .dua-part { padding: 18px 16px; } .dua-part .ar.indopak, .dua-part .ar.uthmani { font-size: 26px; } }
 .dua-part .ar .sep { font-family: "Noto Naskh Arabic", "Geeza Pro", "Times New Roman", serif; font-size: .8em; }
+/* The ayahs before a Quranic dua, and the hadith a dua comes from (HadeethEnc.com) */
+.dua-part .ctx { margin-top: 4px; font-size: 16px; color: #3d4d43; }
+.dua-part .ctx-ref { margin: 4px 0 0; font-size: 14px; }
+.dua-part.he { background: #fbfaf5; }
+.dua-part.he .tr { font-size: 17px; line-height: 1.8; }
+.dua-part .he-e { margin: 0; font-size: 16px; line-height: 1.8; color: #26362c; }
+.dua-part .he-l { margin: 0; padding-inline-start: 22px; font-size: 16px; line-height: 1.7; color: #26362c; }
+.dua-part .he-l li { margin: 0 0 6px; }
+.dua-part.he > .muted { margin: 6px 0 0; font-size: 14px; }
+html[lang="ur"] .dua-part .he-e, html[lang="ur"] .dua-part .he-l, html[lang="ur"] .dua-part.he .tr { font-size: 19px; line-height: 2.1; }
 
 /* Guide pages (tool/web/guide_pages.py) */
 .guide-text .prose { max-width: 820px; }
