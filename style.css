@@ -389,3 +389,14 @@ html[dir="rtl"] .hd-label { text-transform: none; letter-spacing: 0; }
 html[lang="bn"] .ayah .pron, html[lang="hi"] .ayah .pron { font-size: 19px; }
 .bismillah-pron { text-align: center; margin: -4px 0 18px; color: var(--green-800); font-weight: 600; }
 .pron-note { font-size: 14px; margin: 0 0 18px; }
+
+/* Surah pages: hadiths quoting the ayah and ayahs its notes refer to (tool/quran_graph) */
+.ayah-see { margin: 6px 0 0; font-size: 14px; color: #5a6b60; }
+.ayah-hadith { margin: 8px 0 0; font-size: 14px; }
+.ayah-hadith summary { cursor: pointer; color: var(--green-700); font-weight: 600; }
+.ayah-hadith ul { margin: 6px 0 0; padding-inline-start: 20px; }
+.ayah-hadith li { margin: 2px 0; }
+.ayah-topics { margin: 6px 0 0; font-size: 14px; color: #5a6b60; }
+.topic-ref { font-size: 19px; margin: 30px 0 0; }
+.topic-ref a { text-decoration: none; }
+.topic-ref .muted { font-weight: 500; }

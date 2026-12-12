@@ -28,4 +28,8 @@
     <loc>https://apnadeen.com/sitemap-surahs.xml</loc>
     <lastmod>2026-12-12</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://apnadeen.com/sitemap-topics.xml</loc>
+    <lastmod>2026-12-12</lastmod>
+  </sitemap>
 </sitemapindex>
