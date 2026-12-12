@@ -9,6 +9,10 @@
     <lastmod>2026-12-12</lastmod>
   </sitemap>
   <sitemap>
+    <loc>https://apnadeen.com/sitemap-hijri.xml</loc>
+    <lastmod>2026-12-12</lastmod>
+  </sitemap>
+  <sitemap>
     <loc>https://apnadeen.com/sitemap-pages.xml</loc>
     <lastmod>2026-12-12</lastmod>
   </sitemap>
@@ -22,6 +26,6 @@
   </sitemap>
   <sitemap>
     <loc>https://apnadeen.com/sitemap-surahs.xml</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </sitemap>
 </sitemapindex>
